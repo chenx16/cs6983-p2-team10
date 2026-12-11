@@ -22,9 +22,9 @@
     "db:seed": "npm run prisma:seed --workspace=@forecasthub/api"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "concurrently": "^9.1.2",
-    "prettier": "^3.6.2",
+    "prettier": "^3.10.2",
     "typescript": "^5.9.3"
   }
 }
